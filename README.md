@@ -83,19 +83,9 @@ HOW TO RUN
 - Ethereal email account
 
 ## Setup
-
-### Backend
-1. cd server
-2. npm install
-3. Create .env file (see .env.example)
-4. npm start
-
-
-### Frontend
-1. cd frontend
-2. npm install
-3. npm run dev
-
+start up 
+in powershel terminal run this command to start all
+.\start-ptc.ps1
 
 ## Note
 OTP emails use Ethereal (fake SMTP). Check terminal for preview URL after login.
